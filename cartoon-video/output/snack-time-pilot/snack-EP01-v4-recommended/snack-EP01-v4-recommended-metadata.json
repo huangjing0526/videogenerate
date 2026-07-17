@@ -1,0 +1,187 @@
+{
+  "episode_id": "snack-EP01",
+  "version": "v4-recommended",
+  "duration_seconds": 60.0,
+  "fps": 24,
+  "resolution": "1080x1920",
+  "voice_strategy": "Parentese Teacher main track plus subtle song-speech chimes only in hello and review.",
+  "voice_events": [
+    {
+      "cue_id": "hello_a",
+      "start": 0.35,
+      "end": 2.054,
+      "display_text": "Hello, hello!",
+      "language": "en"
+    },
+    {
+      "cue_id": "hello_b",
+      "start": 3.15,
+      "end": 5.118,
+      "display_text": "Hi, Mila!",
+      "language": "en"
+    },
+    {
+      "cue_id": "apple_word",
+      "start": 6.0,
+      "end": 7.008,
+      "display_text": "Apple!",
+      "language": "en"
+    },
+    {
+      "cue_id": "apple_phrase",
+      "start": 8.15,
+      "end": 10.094000000000001,
+      "display_text": "I see an apple.",
+      "language": "en"
+    },
+    {
+      "cue_id": "apple_echo",
+      "start": 11.6,
+      "end": 12.824,
+      "display_text": "Apple.",
+      "language": "en"
+    },
+    {
+      "cue_id": "banana_word",
+      "start": 15.35,
+      "end": 16.622,
+      "display_text": "Banana!",
+      "language": "en"
+    },
+    {
+      "cue_id": "banana_phrase",
+      "start": 17.65,
+      "end": 19.642,
+      "display_text": "I see a banana.",
+      "language": "en"
+    },
+    {
+      "cue_id": "banana_echo",
+      "start": 20.95,
+      "end": 22.317999999999998,
+      "display_text": "Banana.",
+      "language": "en"
+    },
+    {
+      "cue_id": "cup_word",
+      "start": 25.35,
+      "end": 26.358,
+      "display_text": "Cup!",
+      "language": "en"
+    },
+    {
+      "cue_id": "cup_phrase",
+      "start": 27.45,
+      "end": 28.89,
+      "display_text": "I see a cup.",
+      "language": "en"
+    },
+    {
+      "cue_id": "cup_echo",
+      "start": 30.55,
+      "end": 31.630000000000003,
+      "display_text": "Cup.",
+      "language": "en"
+    },
+    {
+      "cue_id": "review_words",
+      "start": 35.35,
+      "end": 38.686,
+      "display_text": "Apple. Banana. Cup.",
+      "language": "en"
+    },
+    {
+      "cue_id": "review_question",
+      "start": 39.65,
+      "end": 41.065999999999995,
+      "display_text": "What do you see?",
+      "language": "en"
+    },
+    {
+      "cue_id": "review_model",
+      "start": 44.25,
+      "end": 45.978,
+      "display_text": "I see a cup.",
+      "language": "en"
+    },
+    {
+      "cue_id": "caregiver_zh_a",
+      "start": 50.35,
+      "end": 54.238,
+      "display_text": "家长提示：拿苹果给宝宝看，等他看。",
+      "language": "zh"
+    },
+    {
+      "cue_id": "caregiver_en_a",
+      "start": 55.1,
+      "end": 56.036,
+      "display_text": "Apple.",
+      "language": "en"
+    },
+    {
+      "cue_id": "caregiver_en_b",
+      "start": 57.15,
+      "end": 58.806,
+      "display_text": "I see an apple.",
+      "language": "en"
+    }
+  ],
+  "source_assets": {
+    "voice_pack": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack",
+    "action_pack": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v3-action-pack",
+    "poses": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v3-action-pack/poses",
+    "objects": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v3-action-pack/objects"
+  },
+  "outputs": {
+    "video": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v4-recommended/snack-EP01-v4-recommended.mp4",
+    "player_html": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v4-recommended/snack-EP01-v4-recommended-player.html",
+    "storyboard": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v4-recommended/snack-EP01-v4-recommended-storyboard.png",
+    "recommended_wav": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v4-recommended/audio/snack-EP01-recommended-voice.wav",
+    "recommended_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v4-recommended/audio/snack-EP01-recommended-voice.mp3",
+    "qa": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v4-recommended/snack-EP01-v4-recommended-qa.md"
+  },
+  "media_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "60.000000",
+      "size": "2852545"
+    }
+  },
+  "audio_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "mp3",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "60.000000",
+      "size": "1201155"
+    }
+  },
+  "video_volume": {
+    "mean_volume": "-25.7 dB",
+    "max_volume": "-3.0 dB"
+  }
+}

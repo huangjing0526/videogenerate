@@ -1,0 +1,1303 @@
+{
+  "episode_id": "snack-EP01",
+  "pack_id": "EP01-voice-style-pack",
+  "duration_seconds": 60.0,
+  "sample_rate": 44100,
+  "research_basis": [
+    {
+      "label": "Super Simple teaching guidance",
+      "url": "https://supersimple.com/how-to-teach-super-simple-songs/",
+      "adapted_pattern": "routine, repetition, gesture, simple language"
+    },
+    {
+      "label": "Lingokids food vocabulary examples",
+      "url": "https://lingokids.com/english-for-kids/videos/food-names",
+      "adapted_pattern": "clear topic grouping and simple food words"
+    },
+    {
+      "label": "Harvard serve-and-return",
+      "url": "https://developingchild.harvard.edu/key-concept/serve-and-return/",
+      "adapted_pattern": "show, wait, respond, model again"
+    },
+    {
+      "label": "ZERO TO THREE talking tips",
+      "url": "https://www.zerotothree.org/resource/tips-on-learning-to-talk/",
+      "adapted_pattern": "caregiver-facing prompts and real-life transfer"
+    },
+    {
+      "label": "UW I-LABS parentese research",
+      "url": "https://ilabs.uw.edu/i-labs-news/parent-coaching-advances-infant-language-development/",
+      "adapted_pattern": "slower pace, higher pitch, clearer intonation"
+    }
+  ],
+  "source_lesson": "/Users/kp/workspace/video/ai-generated/cartoon-video/lessons/snack-time-pilot/snack-time-pilot.md",
+  "styles": [
+    {
+      "style_id": "parentese_teacher",
+      "title": "A. Parentese Teacher",
+      "summary": "高表情度的亲子英语老师：更慢、更亮、更会等待，适合 1-3 岁抓注意力。",
+      "best_for": "正式 EP01 主线首选，尤其适合短词和看物回应。",
+      "english_voice": "en-US-AvaMultilingualNeural",
+      "chinese_voice": "zh-CN-XiaoxiaoNeural",
+      "base_rate": "-18%",
+      "base_pitch": "+10Hz",
+      "chinese_rate": "-4%",
+      "chinese_pitch": "+2Hz",
+      "mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/parentese_teacher.mp3",
+      "wav": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/parentese_teacher.wav",
+      "waveform": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/waveforms/parentese_teacher.png",
+      "media": {
+        "format": {
+          "duration": "60.000000",
+          "size": "1201155"
+        }
+      },
+      "volume": {
+        "mean_volume": "-26.1 dB",
+        "max_volume": "-5.4 dB"
+      },
+      "events": [
+        {
+          "cue_id": "hello_a",
+          "style_id": "parentese_teacher",
+          "start": 0.35,
+          "display_text": "Hello, hello!",
+          "tts_text": "Hello, hello!",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-20%",
+          "pitch": "+12Hz",
+          "volume": "+0%",
+          "delivery": "Bright smile, lifted pitch on the second hello.",
+          "purpose": "opening routine",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/hello_a.mp3",
+          "clip_duration": 1.704
+        },
+        {
+          "cue_id": "hello_b",
+          "style_id": "parentese_teacher",
+          "start": 3.15,
+          "display_text": "Hi, Mila!",
+          "tts_text": "Hi, Meela!",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-18%",
+          "pitch": "+11Hz",
+          "volume": "+0%",
+          "delivery": "Warm greeting; pronounce Mila as Mee-lah, not My-lah.",
+          "purpose": "character greeting",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/hello_b.mp3",
+          "clip_duration": 1.968
+        },
+        {
+          "cue_id": "apple_word",
+          "style_id": "parentese_teacher",
+          "start": 6.0,
+          "display_text": "Apple!",
+          "tts_text": "Apple!",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-15%",
+          "pitch": "+15Hz",
+          "volume": "+2%",
+          "delivery": "Discovery pop: quick smile before the word, upward final contour.",
+          "purpose": "target word reveal",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/apple_word.mp3",
+          "clip_duration": 1.008
+        },
+        {
+          "cue_id": "apple_phrase",
+          "style_id": "parentese_teacher",
+          "start": 8.15,
+          "display_text": "I see an apple.",
+          "tts_text": "I see an apple.",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-22%",
+          "pitch": "+9Hz",
+          "volume": "+0%",
+          "delivery": "Slow model; link an apple naturally, then land softly.",
+          "purpose": "target phrase model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/apple_phrase.mp3",
+          "clip_duration": 1.944
+        },
+        {
+          "cue_id": "apple_echo",
+          "style_id": "parentese_teacher",
+          "start": 11.6,
+          "display_text": "Apple.",
+          "tts_text": "Apple.",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-24%",
+          "pitch": "+11Hz",
+          "volume": "-1%",
+          "delivery": "Softer echo after a listen pause; inviting, not drilled.",
+          "purpose": "child response echo",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/apple_echo.mp3",
+          "clip_duration": 1.224
+        },
+        {
+          "cue_id": "banana_word",
+          "style_id": "parentese_teacher",
+          "start": 15.35,
+          "display_text": "Banana!",
+          "tts_text": "Banana!",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-17%",
+          "pitch": "+15Hz",
+          "volume": "+2%",
+          "delivery": "Playful three-beat word; keep the second syllable light.",
+          "purpose": "target word reveal",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/banana_word.mp3",
+          "clip_duration": 1.272
+        },
+        {
+          "cue_id": "banana_phrase",
+          "style_id": "parentese_teacher",
+          "start": 17.65,
+          "display_text": "I see a banana.",
+          "tts_text": "I see a banana.",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-22%",
+          "pitch": "+9Hz",
+          "volume": "+0%",
+          "delivery": "Model sentence with a clear but natural schwa in a banana.",
+          "purpose": "target phrase model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/banana_phrase.mp3",
+          "clip_duration": 1.992
+        },
+        {
+          "cue_id": "banana_echo",
+          "style_id": "parentese_teacher",
+          "start": 20.95,
+          "display_text": "Banana.",
+          "tts_text": "Banana.",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-24%",
+          "pitch": "+11Hz",
+          "volume": "-1%",
+          "delivery": "Friendly repeat after the pause; smile through the last syllable.",
+          "purpose": "child response echo",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/banana_echo.mp3",
+          "clip_duration": 1.368
+        },
+        {
+          "cue_id": "cup_word",
+          "style_id": "parentese_teacher",
+          "start": 25.35,
+          "display_text": "Cup!",
+          "tts_text": "Cup!",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-16%",
+          "pitch": "+15Hz",
+          "volume": "+2%",
+          "delivery": "Short and crisp, with a tiny excited lift.",
+          "purpose": "target word reveal",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/cup_word.mp3",
+          "clip_duration": 1.008
+        },
+        {
+          "cue_id": "cup_phrase",
+          "style_id": "parentese_teacher",
+          "start": 27.45,
+          "display_text": "I see a cup.",
+          "tts_text": "I see a cup.",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-22%",
+          "pitch": "+9Hz",
+          "volume": "+0%",
+          "delivery": "Clear model sentence; do not over-stress a.",
+          "purpose": "target phrase model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/cup_phrase.mp3",
+          "clip_duration": 1.44
+        },
+        {
+          "cue_id": "cup_echo",
+          "style_id": "parentese_teacher",
+          "start": 30.55,
+          "display_text": "Cup.",
+          "tts_text": "Cup.",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-24%",
+          "pitch": "+11Hz",
+          "volume": "-1%",
+          "delivery": "Small soft repeat; leave room after it.",
+          "purpose": "child response echo",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/cup_echo.mp3",
+          "clip_duration": 1.08
+        },
+        {
+          "cue_id": "review_words",
+          "style_id": "parentese_teacher",
+          "start": 35.35,
+          "display_text": "Apple. Banana. Cup.",
+          "tts_text": "Apple. Banana. Cup.",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-21%",
+          "pitch": "+12Hz",
+          "volume": "+0%",
+          "delivery": "Gentle rhythm, three separate beats, no rush.",
+          "purpose": "review loop",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/review_words.mp3",
+          "clip_duration": 3.336
+        },
+        {
+          "cue_id": "review_question",
+          "style_id": "parentese_teacher",
+          "start": 39.65,
+          "display_text": "What do you see?",
+          "tts_text": "What do you see?",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-22%",
+          "pitch": "+14Hz",
+          "volume": "+0%",
+          "delivery": "Real question contour; rise at the end and wait.",
+          "purpose": "serve-and-return prompt",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/review_question.mp3",
+          "clip_duration": 1.416
+        },
+        {
+          "cue_id": "review_model",
+          "style_id": "parentese_teacher",
+          "start": 44.25,
+          "display_text": "I see a cup.",
+          "tts_text": "I see a cup.",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-22%",
+          "pitch": "+10Hz",
+          "volume": "+0%",
+          "delivery": "Answer model after the waiting space; satisfied falling contour.",
+          "purpose": "answer model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/review_model.mp3",
+          "clip_duration": 1.728
+        },
+        {
+          "cue_id": "caregiver_zh_a",
+          "style_id": "parentese_teacher",
+          "start": 50.35,
+          "display_text": "家长提示：拿苹果给宝宝看，等他看。",
+          "tts_text": "家长提示：拿苹果给宝宝看，等他看。",
+          "language": "zh",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "+4%",
+          "pitch": "+2Hz",
+          "volume": "+0%",
+          "delivery": "Switch to parent-facing Chinese; warm and concise.",
+          "purpose": "caregiver transfer prompt",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/caregiver_zh_a.mp3",
+          "clip_duration": 3.888
+        },
+        {
+          "cue_id": "caregiver_en_a",
+          "style_id": "parentese_teacher",
+          "start": 55.1,
+          "display_text": "Apple.",
+          "tts_text": "Apple.",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-6%",
+          "pitch": "+11Hz",
+          "volume": "+0%",
+          "delivery": "Keep the English model native even inside the Chinese prompt.",
+          "purpose": "caregiver English model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/caregiver_en_a.mp3",
+          "clip_duration": 0.936
+        },
+        {
+          "cue_id": "caregiver_en_b",
+          "style_id": "parentese_teacher",
+          "start": 57.15,
+          "display_text": "I see an apple.",
+          "tts_text": "I see an apple.",
+          "language": "en",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": "-6%",
+          "pitch": "+10Hz",
+          "volume": "+0%",
+          "delivery": "Final clear model; link an apple naturally.",
+          "purpose": "caregiver English model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/parentese_teacher/caregiver_en_b.mp3",
+          "clip_duration": 1.656
+        }
+      ],
+      "timing_summary": [
+        {
+          "cue_id": "hello_a",
+          "start": 0.35,
+          "duration": 1.704,
+          "gap_after": 1.096,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "hello_b",
+          "start": 3.15,
+          "duration": 1.968,
+          "gap_after": 0.882,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "apple_word",
+          "start": 6.0,
+          "duration": 1.008,
+          "gap_after": 1.142,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "apple_phrase",
+          "start": 8.15,
+          "duration": 1.944,
+          "gap_after": 1.506,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "apple_echo",
+          "start": 11.6,
+          "duration": 1.224,
+          "gap_after": 2.526,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "banana_word",
+          "start": 15.35,
+          "duration": 1.272,
+          "gap_after": 1.028,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "banana_phrase",
+          "start": 17.65,
+          "duration": 1.992,
+          "gap_after": 1.308,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "banana_echo",
+          "start": 20.95,
+          "duration": 1.368,
+          "gap_after": 3.032,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "cup_word",
+          "start": 25.35,
+          "duration": 1.008,
+          "gap_after": 1.092,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "cup_phrase",
+          "start": 27.45,
+          "duration": 1.44,
+          "gap_after": 1.66,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "cup_echo",
+          "start": 30.55,
+          "duration": 1.08,
+          "gap_after": 3.72,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "review_words",
+          "start": 35.35,
+          "duration": 3.336,
+          "gap_after": 0.964,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "review_question",
+          "start": 39.65,
+          "duration": 1.416,
+          "gap_after": 3.184,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "review_model",
+          "start": 44.25,
+          "duration": 1.728,
+          "gap_after": 4.372,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "caregiver_zh_a",
+          "start": 50.35,
+          "duration": 3.888,
+          "gap_after": 0.862,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "caregiver_en_a",
+          "start": 55.1,
+          "duration": 0.936,
+          "gap_after": 1.114,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "caregiver_en_b",
+          "start": 57.15,
+          "duration": 1.656,
+          "gap_after": 1.194,
+          "overlaps_next": false
+        }
+      ]
+    },
+    {
+      "style_id": "rhythmic_song_speech",
+      "title": "B. Rhythmic Song-Speech",
+      "summary": "轻微儿歌感，但不复制旋律：用更明显的节拍、短停顿和低音量提示音制造记忆点。",
+      "best_for": "开头、复习段或短视频切片；全片使用时要控制甜度。",
+      "english_voice": "en-US-AnaNeural",
+      "chinese_voice": "zh-CN-XiaoyiNeural",
+      "base_rate": "-14%",
+      "base_pitch": "+8Hz",
+      "chinese_rate": "-3%",
+      "chinese_pitch": "+3Hz",
+      "mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/rhythmic_song_speech.mp3",
+      "wav": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/rhythmic_song_speech.wav",
+      "waveform": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/waveforms/rhythmic_song_speech.png",
+      "media": {
+        "format": {
+          "duration": "60.000000",
+          "size": "1201155"
+        }
+      },
+      "volume": {
+        "mean_volume": "-26.4 dB",
+        "max_volume": "-5.4 dB"
+      },
+      "events": [
+        {
+          "cue_id": "hello_a",
+          "style_id": "rhythmic_song_speech",
+          "start": 0.35,
+          "display_text": "Hello, hello!",
+          "tts_text": "Hello, hello!",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-16%",
+          "pitch": "+10Hz",
+          "volume": "+0%",
+          "delivery": "Bright smile, lifted pitch on the second hello.",
+          "purpose": "opening routine",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/hello_a.mp3",
+          "clip_duration": 2.64
+        },
+        {
+          "cue_id": "hello_b",
+          "style_id": "rhythmic_song_speech",
+          "start": 3.15,
+          "display_text": "Hi, Mila!",
+          "tts_text": "Hi, Meela!",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-14%",
+          "pitch": "+9Hz",
+          "volume": "+0%",
+          "delivery": "Warm greeting; pronounce Mila as Mee-lah, not My-lah.",
+          "purpose": "character greeting",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/hello_b.mp3",
+          "clip_duration": 2.424
+        },
+        {
+          "cue_id": "apple_word",
+          "style_id": "rhythmic_song_speech",
+          "start": 6.0,
+          "display_text": "Apple!",
+          "tts_text": "Apple!",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-11%",
+          "pitch": "+13Hz",
+          "volume": "+2%",
+          "delivery": "Discovery pop: quick smile before the word, upward final contour.",
+          "purpose": "target word reveal",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/apple_word.mp3",
+          "clip_duration": 1.68
+        },
+        {
+          "cue_id": "apple_phrase",
+          "style_id": "rhythmic_song_speech",
+          "start": 8.15,
+          "display_text": "I see an apple.",
+          "tts_text": "I see an apple.",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-18%",
+          "pitch": "+7Hz",
+          "volume": "+0%",
+          "delivery": "Slow model; link an apple naturally, then land softly.",
+          "purpose": "target phrase model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/apple_phrase.mp3",
+          "clip_duration": 2.592
+        },
+        {
+          "cue_id": "apple_echo",
+          "style_id": "rhythmic_song_speech",
+          "start": 11.6,
+          "display_text": "Apple.",
+          "tts_text": "Apple.",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-20%",
+          "pitch": "+9Hz",
+          "volume": "-1%",
+          "delivery": "Softer echo after a listen pause; inviting, not drilled.",
+          "purpose": "child response echo",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/apple_echo.mp3",
+          "clip_duration": 1.848
+        },
+        {
+          "cue_id": "banana_word",
+          "style_id": "rhythmic_song_speech",
+          "start": 15.35,
+          "display_text": "Banana!",
+          "tts_text": "Banana!",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-13%",
+          "pitch": "+13Hz",
+          "volume": "+2%",
+          "delivery": "Playful three-beat word; keep the second syllable light.",
+          "purpose": "target word reveal",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/banana_word.mp3",
+          "clip_duration": 1.896
+        },
+        {
+          "cue_id": "banana_phrase",
+          "style_id": "rhythmic_song_speech",
+          "start": 17.65,
+          "display_text": "I see a banana.",
+          "tts_text": "I see a banana.",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-18%",
+          "pitch": "+7Hz",
+          "volume": "+0%",
+          "delivery": "Model sentence with a clear but natural schwa in a banana.",
+          "purpose": "target phrase model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/banana_phrase.mp3",
+          "clip_duration": 2.688
+        },
+        {
+          "cue_id": "banana_echo",
+          "style_id": "rhythmic_song_speech",
+          "start": 20.95,
+          "display_text": "Banana.",
+          "tts_text": "Banana.",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-20%",
+          "pitch": "+9Hz",
+          "volume": "-1%",
+          "delivery": "Friendly repeat after the pause; smile through the last syllable.",
+          "purpose": "child response echo",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/banana_echo.mp3",
+          "clip_duration": 2.064
+        },
+        {
+          "cue_id": "cup_word",
+          "style_id": "rhythmic_song_speech",
+          "start": 25.35,
+          "display_text": "Cup!",
+          "tts_text": "Cup!",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-12%",
+          "pitch": "+13Hz",
+          "volume": "+2%",
+          "delivery": "Short and crisp, with a tiny excited lift.",
+          "purpose": "target word reveal",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/cup_word.mp3",
+          "clip_duration": 1.512
+        },
+        {
+          "cue_id": "cup_phrase",
+          "style_id": "rhythmic_song_speech",
+          "start": 27.45,
+          "display_text": "I see a cup.",
+          "tts_text": "I see a cup.",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-18%",
+          "pitch": "+7Hz",
+          "volume": "+0%",
+          "delivery": "Clear model sentence; do not over-stress a.",
+          "purpose": "target phrase model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/cup_phrase.mp3",
+          "clip_duration": 2.376
+        },
+        {
+          "cue_id": "cup_echo",
+          "style_id": "rhythmic_song_speech",
+          "start": 30.55,
+          "display_text": "Cup.",
+          "tts_text": "Cup.",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-20%",
+          "pitch": "+9Hz",
+          "volume": "-1%",
+          "delivery": "Small soft repeat; leave room after it.",
+          "purpose": "child response echo",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/cup_echo.mp3",
+          "clip_duration": 1.68
+        },
+        {
+          "cue_id": "review_words",
+          "style_id": "rhythmic_song_speech",
+          "start": 35.35,
+          "display_text": "Apple. Banana. Cup.",
+          "tts_text": "Apple... banana... cup!",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-17%",
+          "pitch": "+10Hz",
+          "volume": "+0%",
+          "delivery": "Gentle rhythm, three separate beats, no rush.",
+          "purpose": "review loop",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/review_words.mp3",
+          "clip_duration": 3.504
+        },
+        {
+          "cue_id": "review_question",
+          "style_id": "rhythmic_song_speech",
+          "start": 39.65,
+          "display_text": "What do you see?",
+          "tts_text": "What do you see?",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-18%",
+          "pitch": "+12Hz",
+          "volume": "+0%",
+          "delivery": "Real question contour; rise at the end and wait.",
+          "purpose": "serve-and-return prompt",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/review_question.mp3",
+          "clip_duration": 2.208
+        },
+        {
+          "cue_id": "review_model",
+          "style_id": "rhythmic_song_speech",
+          "start": 44.25,
+          "display_text": "I see a cup.",
+          "tts_text": "I see a cup.",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-18%",
+          "pitch": "+8Hz",
+          "volume": "+0%",
+          "delivery": "Answer model after the waiting space; satisfied falling contour.",
+          "purpose": "answer model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/review_model.mp3",
+          "clip_duration": 2.376
+        },
+        {
+          "cue_id": "caregiver_zh_a",
+          "style_id": "rhythmic_song_speech",
+          "start": 50.35,
+          "display_text": "家长提示：拿苹果给宝宝看，等他看。",
+          "tts_text": "家长提示：拿苹果给宝宝看，等他看。",
+          "language": "zh",
+          "voice": "zh-CN-XiaoyiNeural",
+          "rate": "+5%",
+          "pitch": "+3Hz",
+          "volume": "+0%",
+          "delivery": "Switch to parent-facing Chinese; warm and concise.",
+          "purpose": "caregiver transfer prompt",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/caregiver_zh_a.mp3",
+          "clip_duration": 4.008
+        },
+        {
+          "cue_id": "caregiver_en_a",
+          "style_id": "rhythmic_song_speech",
+          "start": 55.1,
+          "display_text": "Apple.",
+          "tts_text": "Apple.",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-2%",
+          "pitch": "+9Hz",
+          "volume": "+0%",
+          "delivery": "Keep the English model native even inside the Chinese prompt.",
+          "purpose": "caregiver English model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/caregiver_en_a.mp3",
+          "clip_duration": 1.536
+        },
+        {
+          "cue_id": "caregiver_en_b",
+          "style_id": "rhythmic_song_speech",
+          "start": 57.15,
+          "display_text": "I see an apple.",
+          "tts_text": "I see an apple.",
+          "language": "en",
+          "voice": "en-US-AnaNeural",
+          "rate": "-2%",
+          "pitch": "+8Hz",
+          "volume": "+0%",
+          "delivery": "Final clear model; link an apple naturally.",
+          "purpose": "caregiver English model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/rhythmic_song_speech/caregiver_en_b.mp3",
+          "clip_duration": 2.184
+        }
+      ],
+      "timing_summary": [
+        {
+          "cue_id": "hello_a",
+          "start": 0.35,
+          "duration": 2.64,
+          "gap_after": 0.16,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "hello_b",
+          "start": 3.15,
+          "duration": 2.424,
+          "gap_after": 0.426,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "apple_word",
+          "start": 6.0,
+          "duration": 1.68,
+          "gap_after": 0.47,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "apple_phrase",
+          "start": 8.15,
+          "duration": 2.592,
+          "gap_after": 0.858,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "apple_echo",
+          "start": 11.6,
+          "duration": 1.848,
+          "gap_after": 1.902,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "banana_word",
+          "start": 15.35,
+          "duration": 1.896,
+          "gap_after": 0.404,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "banana_phrase",
+          "start": 17.65,
+          "duration": 2.688,
+          "gap_after": 0.612,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "banana_echo",
+          "start": 20.95,
+          "duration": 2.064,
+          "gap_after": 2.336,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "cup_word",
+          "start": 25.35,
+          "duration": 1.512,
+          "gap_after": 0.588,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "cup_phrase",
+          "start": 27.45,
+          "duration": 2.376,
+          "gap_after": 0.724,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "cup_echo",
+          "start": 30.55,
+          "duration": 1.68,
+          "gap_after": 3.12,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "review_words",
+          "start": 35.35,
+          "duration": 3.504,
+          "gap_after": 0.796,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "review_question",
+          "start": 39.65,
+          "duration": 2.208,
+          "gap_after": 2.392,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "review_model",
+          "start": 44.25,
+          "duration": 2.376,
+          "gap_after": 3.724,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "caregiver_zh_a",
+          "start": 50.35,
+          "duration": 4.008,
+          "gap_after": 0.742,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "caregiver_en_a",
+          "start": 55.1,
+          "duration": 1.536,
+          "gap_after": 0.514,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "caregiver_en_b",
+          "start": 57.15,
+          "duration": 2.184,
+          "gap_after": 0.666,
+          "overlaps_next": false
+        }
+      ]
+    },
+    {
+      "style_id": "calm_bilingual_guide",
+      "title": "C. Calm Bilingual Guide",
+      "summary": "更克制的亲子共看旁白：英文自然、中文清楚，不抢画面。",
+      "best_for": "如果画面动作已经很丰富，这版更耐听，也更适合作为家长提示基准。",
+      "english_voice": "en-US-EmmaMultilingualNeural",
+      "chinese_voice": "zh-CN-XiaoxiaoNeural",
+      "base_rate": "-12%",
+      "base_pitch": "+4Hz",
+      "chinese_rate": "-2%",
+      "chinese_pitch": "+1Hz",
+      "mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/calm_bilingual_guide.mp3",
+      "wav": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/calm_bilingual_guide.wav",
+      "waveform": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/waveforms/calm_bilingual_guide.png",
+      "media": {
+        "format": {
+          "duration": "60.000000",
+          "size": "1201155"
+        }
+      },
+      "volume": {
+        "mean_volume": "-25.3 dB",
+        "max_volume": "-5.4 dB"
+      },
+      "events": [
+        {
+          "cue_id": "hello_a",
+          "style_id": "calm_bilingual_guide",
+          "start": 0.35,
+          "display_text": "Hello, hello!",
+          "tts_text": "Hello, hello!",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-14%",
+          "pitch": "+6Hz",
+          "volume": "+0%",
+          "delivery": "Bright smile, lifted pitch on the second hello.",
+          "purpose": "opening routine",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/hello_a.mp3",
+          "clip_duration": 1.344
+        },
+        {
+          "cue_id": "hello_b",
+          "style_id": "calm_bilingual_guide",
+          "start": 3.15,
+          "display_text": "Hi, Mila!",
+          "tts_text": "Hi, Meela!",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-12%",
+          "pitch": "+5Hz",
+          "volume": "+0%",
+          "delivery": "Warm greeting; pronounce Mila as Mee-lah, not My-lah.",
+          "purpose": "character greeting",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/hello_b.mp3",
+          "clip_duration": 2.208
+        },
+        {
+          "cue_id": "apple_word",
+          "style_id": "calm_bilingual_guide",
+          "start": 6.0,
+          "display_text": "Apple!",
+          "tts_text": "Apple!",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-9%",
+          "pitch": "+9Hz",
+          "volume": "+2%",
+          "delivery": "Discovery pop: quick smile before the word, upward final contour.",
+          "purpose": "target word reveal",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/apple_word.mp3",
+          "clip_duration": 1.032
+        },
+        {
+          "cue_id": "apple_phrase",
+          "style_id": "calm_bilingual_guide",
+          "start": 8.15,
+          "display_text": "I see an apple.",
+          "tts_text": "I see an apple.",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-16%",
+          "pitch": "+3Hz",
+          "volume": "+0%",
+          "delivery": "Slow model; link an apple naturally, then land softly.",
+          "purpose": "target phrase model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/apple_phrase.mp3",
+          "clip_duration": 1.608
+        },
+        {
+          "cue_id": "apple_echo",
+          "style_id": "calm_bilingual_guide",
+          "start": 11.6,
+          "display_text": "Apple.",
+          "tts_text": "Apple.",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-18%",
+          "pitch": "+5Hz",
+          "volume": "-1%",
+          "delivery": "Softer echo after a listen pause; inviting, not drilled.",
+          "purpose": "child response echo",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/apple_echo.mp3",
+          "clip_duration": 1.152
+        },
+        {
+          "cue_id": "banana_word",
+          "style_id": "calm_bilingual_guide",
+          "start": 15.35,
+          "display_text": "Banana!",
+          "tts_text": "Banana!",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-11%",
+          "pitch": "+9Hz",
+          "volume": "+2%",
+          "delivery": "Playful three-beat word; keep the second syllable light.",
+          "purpose": "target word reveal",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/banana_word.mp3",
+          "clip_duration": 1.152
+        },
+        {
+          "cue_id": "banana_phrase",
+          "style_id": "calm_bilingual_guide",
+          "start": 17.65,
+          "display_text": "I see a banana.",
+          "tts_text": "I see a banana.",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-16%",
+          "pitch": "+3Hz",
+          "volume": "+0%",
+          "delivery": "Model sentence with a clear but natural schwa in a banana.",
+          "purpose": "target phrase model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/banana_phrase.mp3",
+          "clip_duration": 1.728
+        },
+        {
+          "cue_id": "banana_echo",
+          "style_id": "calm_bilingual_guide",
+          "start": 20.95,
+          "display_text": "Banana.",
+          "tts_text": "Banana.",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-18%",
+          "pitch": "+5Hz",
+          "volume": "-1%",
+          "delivery": "Friendly repeat after the pause; smile through the last syllable.",
+          "purpose": "child response echo",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/banana_echo.mp3",
+          "clip_duration": 1.272
+        },
+        {
+          "cue_id": "cup_word",
+          "style_id": "calm_bilingual_guide",
+          "start": 25.35,
+          "display_text": "Cup!",
+          "tts_text": "Cup!",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-10%",
+          "pitch": "+9Hz",
+          "volume": "+2%",
+          "delivery": "Short and crisp, with a tiny excited lift.",
+          "purpose": "target word reveal",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/cup_word.mp3",
+          "clip_duration": 0.984
+        },
+        {
+          "cue_id": "cup_phrase",
+          "style_id": "calm_bilingual_guide",
+          "start": 27.45,
+          "display_text": "I see a cup.",
+          "tts_text": "I see a cup.",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-16%",
+          "pitch": "+3Hz",
+          "volume": "+0%",
+          "delivery": "Clear model sentence; do not over-stress a.",
+          "purpose": "target phrase model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/cup_phrase.mp3",
+          "clip_duration": 1.536
+        },
+        {
+          "cue_id": "cup_echo",
+          "style_id": "calm_bilingual_guide",
+          "start": 30.55,
+          "display_text": "Cup.",
+          "tts_text": "Cup.",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-18%",
+          "pitch": "+5Hz",
+          "volume": "-1%",
+          "delivery": "Small soft repeat; leave room after it.",
+          "purpose": "child response echo",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/cup_echo.mp3",
+          "clip_duration": 1.056
+        },
+        {
+          "cue_id": "review_words",
+          "style_id": "calm_bilingual_guide",
+          "start": 35.35,
+          "display_text": "Apple. Banana. Cup.",
+          "tts_text": "Apple. Banana. Cup.",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-15%",
+          "pitch": "+6Hz",
+          "volume": "+0%",
+          "delivery": "Gentle rhythm, three separate beats, no rush.",
+          "purpose": "review loop",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/review_words.mp3",
+          "clip_duration": 3.24
+        },
+        {
+          "cue_id": "review_question",
+          "style_id": "calm_bilingual_guide",
+          "start": 39.65,
+          "display_text": "What do you see?",
+          "tts_text": "What do you see?",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-16%",
+          "pitch": "+8Hz",
+          "volume": "+0%",
+          "delivery": "Real question contour; rise at the end and wait.",
+          "purpose": "serve-and-return prompt",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/review_question.mp3",
+          "clip_duration": 1.44
+        },
+        {
+          "cue_id": "review_model",
+          "style_id": "calm_bilingual_guide",
+          "start": 44.25,
+          "display_text": "I see a cup.",
+          "tts_text": "I see a cup.",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "-16%",
+          "pitch": "+4Hz",
+          "volume": "+0%",
+          "delivery": "Answer model after the waiting space; satisfied falling contour.",
+          "purpose": "answer model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/review_model.mp3",
+          "clip_duration": 1.584
+        },
+        {
+          "cue_id": "caregiver_zh_a",
+          "style_id": "calm_bilingual_guide",
+          "start": 50.35,
+          "display_text": "家长提示：拿苹果给宝宝看，等他看。",
+          "tts_text": "家长提示：拿苹果给宝宝看，等他看。",
+          "language": "zh",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "rate": "+6%",
+          "pitch": "+1Hz",
+          "volume": "+0%",
+          "delivery": "Switch to parent-facing Chinese; warm and concise.",
+          "purpose": "caregiver transfer prompt",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/caregiver_zh_a.mp3",
+          "clip_duration": 3.816
+        },
+        {
+          "cue_id": "caregiver_en_a",
+          "style_id": "calm_bilingual_guide",
+          "start": 55.1,
+          "display_text": "Apple.",
+          "tts_text": "Apple.",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "+0%",
+          "pitch": "+5Hz",
+          "volume": "+0%",
+          "delivery": "Keep the English model native even inside the Chinese prompt.",
+          "purpose": "caregiver English model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/caregiver_en_a.mp3",
+          "clip_duration": 0.912
+        },
+        {
+          "cue_id": "caregiver_en_b",
+          "style_id": "calm_bilingual_guide",
+          "start": 57.15,
+          "display_text": "I see an apple.",
+          "tts_text": "I see an apple.",
+          "language": "en",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": "+0%",
+          "pitch": "+4Hz",
+          "volume": "+0%",
+          "delivery": "Final clear model; link an apple naturally.",
+          "purpose": "caregiver English model",
+          "clip_mp3": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio/clips/calm_bilingual_guide/caregiver_en_b.mp3",
+          "clip_duration": 1.392
+        }
+      ],
+      "timing_summary": [
+        {
+          "cue_id": "hello_a",
+          "start": 0.35,
+          "duration": 1.344,
+          "gap_after": 1.456,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "hello_b",
+          "start": 3.15,
+          "duration": 2.208,
+          "gap_after": 0.642,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "apple_word",
+          "start": 6.0,
+          "duration": 1.032,
+          "gap_after": 1.118,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "apple_phrase",
+          "start": 8.15,
+          "duration": 1.608,
+          "gap_after": 1.842,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "apple_echo",
+          "start": 11.6,
+          "duration": 1.152,
+          "gap_after": 2.598,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "banana_word",
+          "start": 15.35,
+          "duration": 1.152,
+          "gap_after": 1.148,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "banana_phrase",
+          "start": 17.65,
+          "duration": 1.728,
+          "gap_after": 1.572,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "banana_echo",
+          "start": 20.95,
+          "duration": 1.272,
+          "gap_after": 3.128,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "cup_word",
+          "start": 25.35,
+          "duration": 0.984,
+          "gap_after": 1.116,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "cup_phrase",
+          "start": 27.45,
+          "duration": 1.536,
+          "gap_after": 1.564,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "cup_echo",
+          "start": 30.55,
+          "duration": 1.056,
+          "gap_after": 3.744,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "review_words",
+          "start": 35.35,
+          "duration": 3.24,
+          "gap_after": 1.06,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "review_question",
+          "start": 39.65,
+          "duration": 1.44,
+          "gap_after": 3.16,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "review_model",
+          "start": 44.25,
+          "duration": 1.584,
+          "gap_after": 4.516,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "caregiver_zh_a",
+          "start": 50.35,
+          "duration": 3.816,
+          "gap_after": 0.934,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "caregiver_en_a",
+          "start": 55.1,
+          "duration": 0.912,
+          "gap_after": 1.138,
+          "overlaps_next": false
+        },
+        {
+          "cue_id": "caregiver_en_b",
+          "start": 57.15,
+          "duration": 1.392,
+          "gap_after": 1.458,
+          "overlaps_next": false
+        }
+      ]
+    }
+  ],
+  "outputs": {
+    "player_html": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/EP01-voice-style-pack-player.html",
+    "notes": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/EP01-voice-style-pack-notes.md",
+    "metadata": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/EP01-voice-style-pack-metadata.json",
+    "audio_dir": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/audio",
+    "waveform_dir": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-voice-style-pack/waveforms"
+  }
+}

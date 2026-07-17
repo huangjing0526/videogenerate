@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EP01 Voice Style Pack</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #342f29;
+      --muted: #70675c;
+      --paper: #fffaf0;
+      --line: #eadbc4;
+      --teal: #2e7f76;
+      --gold: #d99a2b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f6efe0;
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+    }
+    main {
+      width: min(1120px, calc(100% - 36px));
+      margin: 0 auto;
+      padding: 34px 0 48px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      align-items: end;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 20px;
+      margin-bottom: 22px;
+    }
+    h1 { margin: 0; font-size: clamp(28px, 4vw, 44px); line-height: 1.05; letter-spacing: 0; }
+    h2 { margin: 0 0 8px; font-size: 22px; letter-spacing: 0; }
+    p { margin: 0; color: var(--muted); line-height: 1.6; }
+    .meta { text-align: right; min-width: 190px; font-size: 14px; color: var(--muted); line-height: 1.5; }
+    .style-block {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      margin-top: 18px;
+      box-shadow: 0 10px 28px rgba(85, 64, 34, .07);
+    }
+    .style-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      align-items: start;
+      margin-bottom: 16px;
+    }
+    .style-head span {
+      color: var(--teal);
+      border-left: 3px solid var(--gold);
+      padding-left: 12px;
+      line-height: 1.5;
+      max-width: 310px;
+      font-size: 14px;
+    }
+    audio { width: 100%; display: block; margin: 8px 0 12px; }
+    .waveform {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+    }
+    .notes {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      padding: 0;
+      margin: 16px 0;
+      list-style: none;
+    }
+    .notes li {
+      background: #f7ecd7;
+      border-radius: 6px;
+      padding: 10px 12px;
+      color: var(--muted);
+      line-height: 1.45;
+      font-size: 14px;
+    }
+    details { margin-top: 10px; }
+    summary { cursor: pointer; color: var(--teal); font-weight: 700; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 13px;
+    }
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+      padding: 9px 8px;
+      line-height: 1.45;
+    }
+    th { color: var(--muted); font-weight: 700; }
+    code {
+      background: #f2e4cc;
+      border-radius: 5px;
+      padding: 2px 5px;
+      white-space: nowrap;
+    }
+    a { color: var(--teal); }
+    @media (max-width: 760px) {
+      header, .style-head { display: block; }
+      .meta { text-align: left; margin-top: 14px; }
+      .style-head span { display: block; margin-top: 12px; max-width: none; }
+      .notes { grid-template-columns: 1fr; }
+      table { font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>EP01 Voice Style Pack</h1>
+        <p>Apple / Banana / Cup 的 3 个声音表演方向。重点听：关键词是否抓耳、句子是否地道、停顿是否能让孩子回应。</p>
+      </div>
+      <div class="meta">
+        <div>Duration: 60s each</div>
+        <div>Styles: 3</div>
+        <div><a href="EP01-voice-style-pack-notes.md">查看说明文档</a></div>
+      </div>
+    </header>
+    
+      <section class="style-block">
+        <div class="style-head">
+          <div>
+            <h2>A. Parentese Teacher</h2>
+            <p>高表情度的亲子英语老师：更慢、更亮、更会等待，适合 1-3 岁抓注意力。</p>
+          </div>
+          <span>正式 EP01 主线首选，尤其适合短词和看物回应。</span>
+        </div>
+        <audio controls preload="metadata" src="audio/parentese_teacher.mp3"></audio>
+        <img class="waveform" src="waveforms/parentese_teacher.png" alt="A. Parentese Teacher waveform">
+        <ul class="notes"><li>Keywords are brighter than model sentences.</li><li>Model sentences are slower with a clean final fall.</li><li>Question cue has a clear upward contour followed by silence.</li></ul>
+        <details>
+          <summary>逐句导演表</summary>
+          <table>
+            <thead>
+              <tr><th>Start</th><th>Line</th><th>Purpose</th><th>Delivery</th><th>Rate / Pitch</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>00.35s</td><td>Hello, hello!</td><td>opening routine</td><td>Bright smile, lifted pitch on the second hello.</td><td><code>-20% / +12Hz</code></td></tr>
+<tr><td>03.15s</td><td>Hi, Mila!</td><td>character greeting</td><td>Warm greeting; pronounce Mila as Mee-lah, not My-lah.</td><td><code>-18% / +11Hz</code></td></tr>
+<tr><td>06.00s</td><td>Apple!</td><td>target word reveal</td><td>Discovery pop: quick smile before the word, upward final contour.</td><td><code>-15% / +15Hz</code></td></tr>
+<tr><td>08.15s</td><td>I see an apple.</td><td>target phrase model</td><td>Slow model; link an apple naturally, then land softly.</td><td><code>-22% / +9Hz</code></td></tr>
+<tr><td>11.60s</td><td>Apple.</td><td>child response echo</td><td>Softer echo after a listen pause; inviting, not drilled.</td><td><code>-24% / +11Hz</code></td></tr>
+<tr><td>15.35s</td><td>Banana!</td><td>target word reveal</td><td>Playful three-beat word; keep the second syllable light.</td><td><code>-17% / +15Hz</code></td></tr>
+<tr><td>17.65s</td><td>I see a banana.</td><td>target phrase model</td><td>Model sentence with a clear but natural schwa in a banana.</td><td><code>-22% / +9Hz</code></td></tr>
+<tr><td>20.95s</td><td>Banana.</td><td>child response echo</td><td>Friendly repeat after the pause; smile through the last syllable.</td><td><code>-24% / +11Hz</code></td></tr>
+<tr><td>25.35s</td><td>Cup!</td><td>target word reveal</td><td>Short and crisp, with a tiny excited lift.</td><td><code>-16% / +15Hz</code></td></tr>
+<tr><td>27.45s</td><td>I see a cup.</td><td>target phrase model</td><td>Clear model sentence; do not over-stress a.</td><td><code>-22% / +9Hz</code></td></tr>
+<tr><td>30.55s</td><td>Cup.</td><td>child response echo</td><td>Small soft repeat; leave room after it.</td><td><code>-24% / +11Hz</code></td></tr>
+<tr><td>35.35s</td><td>Apple. Banana. Cup.</td><td>review loop</td><td>Gentle rhythm, three separate beats, no rush.</td><td><code>-21% / +12Hz</code></td></tr>
+<tr><td>39.65s</td><td>What do you see?</td><td>serve-and-return prompt</td><td>Real question contour; rise at the end and wait.</td><td><code>-22% / +14Hz</code></td></tr>
+<tr><td>44.25s</td><td>I see a cup.</td><td>answer model</td><td>Answer model after the waiting space; satisfied falling contour.</td><td><code>-22% / +10Hz</code></td></tr>
+<tr><td>50.35s</td><td>家长提示：拿苹果给宝宝看，等他看。</td><td>caregiver transfer prompt</td><td>Switch to parent-facing Chinese; warm and concise.</td><td><code>+4% / +2Hz</code></td></tr>
+<tr><td>55.10s</td><td>Apple.</td><td>caregiver English model</td><td>Keep the English model native even inside the Chinese prompt.</td><td><code>-6% / +11Hz</code></td></tr>
+<tr><td>57.15s</td><td>I see an apple.</td><td>caregiver English model</td><td>Final clear model; link an apple naturally.</td><td><code>-6% / +10Hz</code></td></tr>
+            </tbody>
+          </table>
+        </details>
+      </section>
+
+      <section class="style-block">
+        <div class="style-head">
+          <div>
+            <h2>B. Rhythmic Song-Speech</h2>
+            <p>轻微儿歌感，但不复制旋律：用更明显的节拍、短停顿和低音量提示音制造记忆点。</p>
+          </div>
+          <span>开头、复习段或短视频切片；全片使用时要控制甜度。</span>
+        </div>
+        <audio controls preload="metadata" src="audio/rhythmic_song_speech.mp3"></audio>
+        <img class="waveform" src="waveforms/rhythmic_song_speech.png" alt="B. Rhythmic Song-Speech waveform">
+        <ul class="notes"><li>Use separated word beats for Apple / Banana / Cup.</li><li>Tiny chimes mark object reveals and review, kept under the voice.</li><li>Avoid singing the whole line; the sentence model stays spoken.</li></ul>
+        <details>
+          <summary>逐句导演表</summary>
+          <table>
+            <thead>
+              <tr><th>Start</th><th>Line</th><th>Purpose</th><th>Delivery</th><th>Rate / Pitch</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>00.35s</td><td>Hello, hello!</td><td>opening routine</td><td>Bright smile, lifted pitch on the second hello.</td><td><code>-16% / +10Hz</code></td></tr>
+<tr><td>03.15s</td><td>Hi, Mila!</td><td>character greeting</td><td>Warm greeting; pronounce Mila as Mee-lah, not My-lah.</td><td><code>-14% / +9Hz</code></td></tr>
+<tr><td>06.00s</td><td>Apple!</td><td>target word reveal</td><td>Discovery pop: quick smile before the word, upward final contour.</td><td><code>-11% / +13Hz</code></td></tr>
+<tr><td>08.15s</td><td>I see an apple.</td><td>target phrase model</td><td>Slow model; link an apple naturally, then land softly.</td><td><code>-18% / +7Hz</code></td></tr>
+<tr><td>11.60s</td><td>Apple.</td><td>child response echo</td><td>Softer echo after a listen pause; inviting, not drilled.</td><td><code>-20% / +9Hz</code></td></tr>
+<tr><td>15.35s</td><td>Banana!</td><td>target word reveal</td><td>Playful three-beat word; keep the second syllable light.</td><td><code>-13% / +13Hz</code></td></tr>
+<tr><td>17.65s</td><td>I see a banana.</td><td>target phrase model</td><td>Model sentence with a clear but natural schwa in a banana.</td><td><code>-18% / +7Hz</code></td></tr>
+<tr><td>20.95s</td><td>Banana.</td><td>child response echo</td><td>Friendly repeat after the pause; smile through the last syllable.</td><td><code>-20% / +9Hz</code></td></tr>
+<tr><td>25.35s</td><td>Cup!</td><td>target word reveal</td><td>Short and crisp, with a tiny excited lift.</td><td><code>-12% / +13Hz</code></td></tr>
+<tr><td>27.45s</td><td>I see a cup.</td><td>target phrase model</td><td>Clear model sentence; do not over-stress a.</td><td><code>-18% / +7Hz</code></td></tr>
+<tr><td>30.55s</td><td>Cup.</td><td>child response echo</td><td>Small soft repeat; leave room after it.</td><td><code>-20% / +9Hz</code></td></tr>
+<tr><td>35.35s</td><td>Apple. Banana. Cup.</td><td>review loop</td><td>Gentle rhythm, three separate beats, no rush.</td><td><code>-17% / +10Hz</code></td></tr>
+<tr><td>39.65s</td><td>What do you see?</td><td>serve-and-return prompt</td><td>Real question contour; rise at the end and wait.</td><td><code>-18% / +12Hz</code></td></tr>
+<tr><td>44.25s</td><td>I see a cup.</td><td>answer model</td><td>Answer model after the waiting space; satisfied falling contour.</td><td><code>-18% / +8Hz</code></td></tr>
+<tr><td>50.35s</td><td>家长提示：拿苹果给宝宝看，等他看。</td><td>caregiver transfer prompt</td><td>Switch to parent-facing Chinese; warm and concise.</td><td><code>+5% / +3Hz</code></td></tr>
+<tr><td>55.10s</td><td>Apple.</td><td>caregiver English model</td><td>Keep the English model native even inside the Chinese prompt.</td><td><code>-2% / +9Hz</code></td></tr>
+<tr><td>57.15s</td><td>I see an apple.</td><td>caregiver English model</td><td>Final clear model; link an apple naturally.</td><td><code>-2% / +8Hz</code></td></tr>
+            </tbody>
+          </table>
+        </details>
+      </section>
+
+      <section class="style-block">
+        <div class="style-head">
+          <div>
+            <h2>C. Calm Bilingual Guide</h2>
+            <p>更克制的亲子共看旁白：英文自然、中文清楚，不抢画面。</p>
+          </div>
+          <span>如果画面动作已经很丰富，这版更耐听，也更适合作为家长提示基准。</span>
+        </div>
+        <audio controls preload="metadata" src="audio/calm_bilingual_guide.mp3"></audio>
+        <img class="waveform" src="waveforms/calm_bilingual_guide.png" alt="C. Calm Bilingual Guide waveform">
+        <ul class="notes"><li>Keep the energy warm but less theatrical.</li><li>Use native English for English phrases and native Chinese for parent prompts.</li><li>Let pauses do more teaching work than extra explanation.</li></ul>
+        <details>
+          <summary>逐句导演表</summary>
+          <table>
+            <thead>
+              <tr><th>Start</th><th>Line</th><th>Purpose</th><th>Delivery</th><th>Rate / Pitch</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>00.35s</td><td>Hello, hello!</td><td>opening routine</td><td>Bright smile, lifted pitch on the second hello.</td><td><code>-14% / +6Hz</code></td></tr>
+<tr><td>03.15s</td><td>Hi, Mila!</td><td>character greeting</td><td>Warm greeting; pronounce Mila as Mee-lah, not My-lah.</td><td><code>-12% / +5Hz</code></td></tr>
+<tr><td>06.00s</td><td>Apple!</td><td>target word reveal</td><td>Discovery pop: quick smile before the word, upward final contour.</td><td><code>-9% / +9Hz</code></td></tr>
+<tr><td>08.15s</td><td>I see an apple.</td><td>target phrase model</td><td>Slow model; link an apple naturally, then land softly.</td><td><code>-16% / +3Hz</code></td></tr>
+<tr><td>11.60s</td><td>Apple.</td><td>child response echo</td><td>Softer echo after a listen pause; inviting, not drilled.</td><td><code>-18% / +5Hz</code></td></tr>
+<tr><td>15.35s</td><td>Banana!</td><td>target word reveal</td><td>Playful three-beat word; keep the second syllable light.</td><td><code>-11% / +9Hz</code></td></tr>
+<tr><td>17.65s</td><td>I see a banana.</td><td>target phrase model</td><td>Model sentence with a clear but natural schwa in a banana.</td><td><code>-16% / +3Hz</code></td></tr>
+<tr><td>20.95s</td><td>Banana.</td><td>child response echo</td><td>Friendly repeat after the pause; smile through the last syllable.</td><td><code>-18% / +5Hz</code></td></tr>
+<tr><td>25.35s</td><td>Cup!</td><td>target word reveal</td><td>Short and crisp, with a tiny excited lift.</td><td><code>-10% / +9Hz</code></td></tr>
+<tr><td>27.45s</td><td>I see a cup.</td><td>target phrase model</td><td>Clear model sentence; do not over-stress a.</td><td><code>-16% / +3Hz</code></td></tr>
+<tr><td>30.55s</td><td>Cup.</td><td>child response echo</td><td>Small soft repeat; leave room after it.</td><td><code>-18% / +5Hz</code></td></tr>
+<tr><td>35.35s</td><td>Apple. Banana. Cup.</td><td>review loop</td><td>Gentle rhythm, three separate beats, no rush.</td><td><code>-15% / +6Hz</code></td></tr>
+<tr><td>39.65s</td><td>What do you see?</td><td>serve-and-return prompt</td><td>Real question contour; rise at the end and wait.</td><td><code>-16% / +8Hz</code></td></tr>
+<tr><td>44.25s</td><td>I see a cup.</td><td>answer model</td><td>Answer model after the waiting space; satisfied falling contour.</td><td><code>-16% / +4Hz</code></td></tr>
+<tr><td>50.35s</td><td>家长提示：拿苹果给宝宝看，等他看。</td><td>caregiver transfer prompt</td><td>Switch to parent-facing Chinese; warm and concise.</td><td><code>+6% / +1Hz</code></td></tr>
+<tr><td>55.10s</td><td>Apple.</td><td>caregiver English model</td><td>Keep the English model native even inside the Chinese prompt.</td><td><code>+0% / +5Hz</code></td></tr>
+<tr><td>57.15s</td><td>I see an apple.</td><td>caregiver English model</td><td>Final clear model; link an apple naturally.</td><td><code>+0% / +4Hz</code></td></tr>
+            </tbody>
+          </table>
+        </details>
+      </section>
+
+  </main>
+</body>
+</html>
