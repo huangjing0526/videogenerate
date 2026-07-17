@@ -1,0 +1,82 @@
+{
+  "title": "Darcy Rejected - 8s Clip",
+  "source": {
+    "book": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "chapter": "Volume II, Chapter XI / Chapter 34",
+    "scene_summary": "Darcy proposes to Elizabeth at Rosings; she refuses after his proud proposal and her anger over Jane and Wickham.",
+    "references": [
+      "https://www.gutenberg.org/files/1342/1342-h/1342-h.htm",
+      "https://pemberley.com/janeinfo/ppv2n34.html"
+    ]
+  },
+  "duration_seconds": 8.0,
+  "fps": 24,
+  "resolution": "1080x1920",
+  "voice_lines": [
+    {
+      "speaker": "Darcy",
+      "start": 1.45,
+      "end": 4.15,
+      "text": "In vain have I struggled. I admire and love you.",
+      "voice": "Daniel",
+      "rate": 182
+    },
+    {
+      "speaker": "Elizabeth",
+      "start": 4.65,
+      "end": 6.55,
+      "text": "I cannot accept you, Mr. Darcy.",
+      "voice": "Samantha",
+      "rate": 184
+    }
+  ],
+  "visual_style": "Programmatic Regency cartoon scene rendered with PIL and ffmpeg.",
+  "outputs": {
+    "video": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/pride-and-prejudice/darcy-rejection-8s/darcy-rejection-8s.mp4",
+    "player_html": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/pride-and-prejudice/darcy-rejection-8s/darcy-rejection-8s-player.html",
+    "storyboard": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/pride-and-prejudice/darcy-rejection-8s/darcy-rejection-8s-storyboard.png",
+    "audio": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/pride-and-prejudice/darcy-rejection-8s/audio/darcy-rejection-8s-audio.wav",
+    "keyframes_dir": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/pride-and-prejudice/darcy-rejection-8s/keyframes"
+  },
+  "media_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "8.000000",
+      "size": "594880"
+    }
+  },
+  "audio_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "pcm_s16le",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "8.000000",
+      "size": "6144102"
+    }
+  }
+}

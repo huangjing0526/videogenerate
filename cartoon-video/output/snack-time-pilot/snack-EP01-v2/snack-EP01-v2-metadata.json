@@ -1,0 +1,213 @@
+{
+  "episode_id": "snack-EP01",
+  "version": "v2",
+  "duration_seconds": 60.0,
+  "fps": 24,
+  "resolution": "1080x1920",
+  "character_reference": "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-master-portrait-9x16.png",
+  "natural_audio_generated": true,
+  "voice_events": [
+    {
+      "event_id": "v01-hello-a",
+      "start": 0.35,
+      "text": "Hello, hello.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v01-hello-b",
+      "start": 2.35,
+      "text": "Hi, Mila!",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v02-apple-a",
+      "start": 5.55,
+      "text": "Apple.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v02-apple-b",
+      "start": 7.25,
+      "text": "I see an apple.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v02-apple-c",
+      "start": 12.15,
+      "text": "Apple.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v03-banana-a",
+      "start": 15.55,
+      "text": "Banana.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v03-banana-b",
+      "start": 17.45,
+      "text": "I see a banana.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v03-banana-c",
+      "start": 22.15,
+      "text": "Banana.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v04-cup-a",
+      "start": 25.55,
+      "text": "Cup.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v04-cup-b",
+      "start": 27.2,
+      "text": "I see a cup.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v04-cup-c",
+      "start": 32.15,
+      "text": "Cup.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v05-review-a",
+      "start": 35.55,
+      "text": "Apple. Banana. Cup.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v05-review-b",
+      "start": 40.4,
+      "text": "What do you see?",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v05-review-c",
+      "start": 46.1,
+      "text": "I see a cup.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v06-caregiver-a",
+      "start": 50.7,
+      "text": "家长提示。拿一个苹果给宝宝看。先说",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "+2Hz"
+    },
+    {
+      "event_id": "v06-caregiver-b",
+      "start": 54.4,
+      "text": "Apple.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    },
+    {
+      "event_id": "v06-caregiver-c",
+      "start": 55.35,
+      "text": "等宝宝看向苹果，再说",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-10%",
+      "pitch": "+2Hz"
+    },
+    {
+      "event_id": "v06-caregiver-d",
+      "start": 57.5,
+      "text": "I see an apple.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-18%",
+      "pitch": "+4Hz"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "01-hello",
+      "start": 0,
+      "end": 5,
+      "focus": "hello",
+      "subtitle": "Hello, hello. Hi, Mila!",
+      "cn_subtitle": ""
+    },
+    {
+      "shot_id": "02-apple",
+      "start": 5,
+      "end": 15,
+      "focus": "apple",
+      "subtitle": "Apple. I see an apple.",
+      "cn_subtitle": ""
+    },
+    {
+      "shot_id": "03-banana",
+      "start": 15,
+      "end": 25,
+      "focus": "banana",
+      "subtitle": "Banana. I see a banana.",
+      "cn_subtitle": ""
+    },
+    {
+      "shot_id": "04-cup",
+      "start": 25,
+      "end": 35,
+      "focus": "cup",
+      "subtitle": "Cup. I see a cup.",
+      "cn_subtitle": ""
+    },
+    {
+      "shot_id": "05-review",
+      "start": 35,
+      "end": 50,
+      "focus": "review",
+      "subtitle": "Apple. Banana. Cup. What do you see?",
+      "cn_subtitle": ""
+    },
+    {
+      "shot_id": "06-caregiver",
+      "start": 50,
+      "end": 60,
+      "focus": "caregiver",
+      "subtitle": "",
+      "cn_subtitle": "家长提示：拿一个苹果给宝宝看。先说 Apple，等宝宝看向苹果，再说 I see an apple."
+    }
+  ],
+  "outputs": {
+    "video": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v2/snack-EP01-v2.mp4",
+    "player_html": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v2/snack-EP01-v2-player.html",
+    "storyboard": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v2/snack-EP01-v2-storyboard.png",
+    "qa": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v2/snack-EP01-v2-qa.md",
+    "metadata": "/Users/kp/workspace/video/ai-generated/cartoon-video/output/snack-time-pilot/snack-EP01-v2/snack-EP01-v2-metadata.json"
+  },
+  "warnings": []
+}
