@@ -1,0 +1,636 @@
+{
+  "generatedAt": "2026-07-11T15:52:42.641Z",
+  "topics": [
+    {
+      "id": "data-to-judgement",
+      "title": "资料看完没结论？直接套这张判断表",
+      "status": "backlog",
+      "source": "AI Radar"
+    },
+    {
+      "id": "prompt-not-magic",
+      "title": "AI 答得太空？直接补这 4 类背景",
+      "status": "进行中",
+      "source": "AI 工作流试验"
+    },
+    {
+      "id": "ai-review-before-writing",
+      "title": "方案怕被问倒？先套这份 AI 挑错清单",
+      "status": "backlog",
+      "source": "AI 工作流试验"
+    },
+    {
+      "id": "meeting-to-decision",
+      "title": "会议纪要别写流水账，直接套这张行动项表",
+      "status": "backlog",
+      "source": "AI 工作流试验"
+    },
+    {
+      "id": "ai-tool-safety",
+      "title": "随手装 AI 插件前，先问它要看你哪些东西",
+      "status": "进行中",
+      "source": "AI Radar"
+    },
+    {
+      "id": "ai-work-handoff",
+      "title": "AI 对话一换窗口就断片？你少写了一张交接条",
+      "status": "进行中",
+      "source": "AI 工作流试验"
+    },
+    {
+      "id": "excel-from-question",
+      "title": "Excel 表越做越乱？先套这张字段设计表",
+      "status": "进行中",
+      "source": "AI 工作流试验"
+    },
+    {
+      "id": "first-users-not-product",
+      "title": "AI 能帮你做出产品，但帮不了你凭空变出用户",
+      "status": "进行中",
+      "source": "AI Radar"
+    },
+    {
+      "id": "boss-only-wants-conclusion",
+      "title": "老板问“所以呢”，直接套这 3 句结论话术",
+      "status": "进行中",
+      "source": "AI 办公现场"
+    },
+    {
+      "id": "email-polite-no-progress",
+      "title": "邮件回得很礼貌却没推进？先套这 4 种回复模板",
+      "status": "进行中",
+      "source": "AI 办公现场"
+    },
+    {
+      "id": "weekly-report-invisible-work",
+      "title": "周报不会写成果？用这张 4 栏表把动作变价值",
+      "status": "进行中",
+      "source": "AI 办公现场"
+    },
+    {
+      "id": "newcomer-repeats-questions",
+      "title": "新人总问重复问题？直接建这份 10 问手册",
+      "status": "进行中",
+      "source": "AI 办公现场"
+    },
+    {
+      "id": "interview-answers-too-smooth",
+      "title": "面试被追问答不上来？直接练这套 5 问法",
+      "status": "进行中",
+      "source": "AI 学习成长"
+    },
+    {
+      "id": "english-learning-not-more-courses",
+      "title": "孩子学英语坚持不下去，别先急着买课",
+      "status": "进行中",
+      "source": "AI 生活实验"
+    },
+    {
+      "id": "wechat-favorites-knowledge",
+      "title": "微信收藏夹越满，脑子越空",
+      "status": "backlog",
+      "source": "AI 学习成长"
+    },
+    {
+      "id": "ai-radar-five-minute-test",
+      "title": "看到一个 AI 工具，别先收藏，先用 5 分钟试这件事",
+      "status": "backlog",
+      "source": "AI Radar"
+    },
+    {
+      "id": "agent-small-loop-not-big-system",
+      "title": "别一上来做 Agent，先让它替你跑完一个小闭环",
+      "status": "进行中",
+      "source": "AI Radar"
+    },
+    {
+      "id": "local-shop-missed-calls",
+      "title": "小店最可惜的不是没流量，是电话没人接",
+      "status": "进行中",
+      "source": "AI Radar"
+    },
+    {
+      "id": "ai-hardware-before-buying",
+      "title": "AI 硬件别急着买，先问它每天替你做哪件事",
+      "status": "进行中",
+      "source": "AI 生活实验"
+    },
+    {
+      "id": "personal-ai-manual",
+      "title": "同一个 AI，别人用起来比你准，是因为他有说明书",
+      "status": "进行中",
+      "source": "AI 学习成长"
+    },
+    {
+      "id": "file-privacy-before-upload",
+      "title": "把文件丢给 AI 前，先删掉这 3 类信息",
+      "status": "进行中",
+      "source": "AI 避坑"
+    },
+    {
+      "id": "resume-not-polish-first",
+      "title": "简历项目经历太空？按这 5 栏补出证据",
+      "status": "进行中",
+      "source": "AI 学习成长"
+    },
+    {
+      "id": "family-decision-not-argue",
+      "title": "家里做决定吵半天，其实缺一张对比表",
+      "status": "进行中",
+      "source": "AI 生活实验"
+    },
+    {
+      "id": "voice-note-to-action",
+      "title": "老板发 3 条语音，直接套这张待办提取表",
+      "status": "进行中",
+      "source": "AI 办公现场"
+    },
+    {
+      "id": "repeat-three-times-automate",
+      "title": "一件事重复做第 3 遍，就该交给 AI 了",
+      "status": "进行中",
+      "source": "AI 工作流试验"
+    },
+    {
+      "id": "ai-result-before-tool",
+      "title": "别问这个 AI 工具强不强，先看它能做出什么成品",
+      "status": "backlog",
+      "source": "AI Radar"
+    },
+    {
+      "id": "ai-news-to-my-opportunity",
+      "title": "每天 AI 新闻那么多，真正该看的只有这一类",
+      "status": "进行中",
+      "source": "AI Radar"
+    },
+    {
+      "id": "obsidian-ai-second-brain-small",
+      "title": "第二大脑别搭太大，先让它记住这 3 件小事",
+      "status": "进行中",
+      "source": "AI 学习成长"
+    },
+    {
+      "id": "ai-video-not-model-but-shot",
+      "title": "AI 视频做不出高级感，通常不是模型问题",
+      "status": "进行中",
+      "source": "AI 生活实验"
+    },
+    {
+      "id": "ai-tool-no-vpn-alternative",
+      "title": "好用的 AI 项目都在 GitHub？普通人先别被劝退",
+      "status": "进行中",
+      "source": "AI Radar"
+    },
+    {
+      "id": "creator-brain-distill-to-me",
+      "title": "别只收藏高手内容，先把他的判断标准拆出来",
+      "status": "进行中",
+      "source": "AI 学习成长"
+    }
+  ],
+  "drafts": [
+    {
+      "id": "2026-06-22-AI工具不是越多越好先学会看权限",
+      "topicId": "ai-tool-safety",
+      "title": "AI工具不是越多越好先学会看权限",
+      "date": "2026-06-22",
+      "draftPath": "content/xhs/草稿/2026-06-22-AI工具不是越多越好先学会看权限.md",
+      "cover": "content/xhs/图片/workflows/topics/AI工具不是越多越好先学会看权限.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/AI工具不是越多越好先学会看权限.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-06-22-想让AI接着干活先给它一张交接单",
+      "topicId": "ai-work-handoff",
+      "title": "想让AI接着干活先给它一张交接单",
+      "date": "2026-06-22",
+      "draftPath": "content/xhs/草稿/2026-06-22-想让AI接着干活先给它一张交接单.md",
+      "cover": "content/xhs/图片/workflows/topics/想让AI接着干活先给它一张交接单.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/想让AI接着干活先给它一张交接单.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-06-23-面试前先别背标准答案先练追问",
+      "topicId": "interview-answers-too-smooth",
+      "title": "面试前先别背标准答案，先练追问",
+      "date": "2026-06-23",
+      "draftPath": "content/xhs/草稿/2026-06-23-面试前先别背标准答案先练追问.md",
+      "cover": "content/xhs/图片/workflows/topics/面试前先别背标准答案先练追问.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/面试前先别背标准答案先练追问.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-06-23-AI小工具越来越好做后普通人该先问谁已经在等它",
+      "topicId": "first-users-not-product",
+      "title": "AI小工具越来越好做后，普通人该先问谁已经在等它",
+      "date": "2026-06-23",
+      "draftPath": "content/xhs/草稿/2026-06-23-AI小工具越来越好做后普通人该先问谁已经在等它.md",
+      "cover": "content/xhs/图片/workflows/topics/AI小工具越来越好做后普通人该先问谁已经在等它.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/AI小工具越来越好做后普通人该先问谁已经在等它.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-06-25-用AI前周报像流水账用AI后领导一眼看到成果",
+      "topicId": "weekly-report-invisible-work",
+      "title": "用 AI 前周报像流水账，用 AI 后领导一眼看到成果",
+      "date": "2026-06-25",
+      "draftPath": "content/xhs/草稿/2026-06-25-用AI前周报像流水账用AI后领导一眼看到成果.md",
+      "cover": "content/xhs/图片/workflows/topics/用AI前周报像流水账用AI后领导一眼看到成果.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/用AI前周报像流水账用AI后领导一眼看到成果.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-06-25-用AI前陪孩子练英语总拖到睡前用AI后每天5分钟就开口",
+      "topicId": "english-learning-not-more-courses",
+      "title": "用 AI 前陪孩子练英语总拖到睡前，用 AI 后每天 5 分钟就开口",
+      "date": "2026-06-25",
+      "draftPath": "content/xhs/草稿/2026-06-25-用AI前陪孩子练英语总拖到睡前用AI后每天5分钟就开口.md",
+      "cover": "content/xhs/图片/workflows/topics/用AI前陪孩子练英语总拖到睡前用AI后每天5分钟就开口.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/用AI前陪孩子练英语总拖到睡前用AI后每天5分钟就开口.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-06-26-AI电话助手出现后普通人该先问谁最怕漏接来电",
+      "topicId": "local-shop-missed-calls",
+      "title": "AI电话助手出现后普通人该先问谁最怕漏接来电",
+      "date": "2026-06-26",
+      "draftPath": "content/xhs/草稿/2026-06-26-AI电话助手出现后普通人该先问谁最怕漏接来电.md",
+      "cover": "content/xhs/图片/workflows/topics/AI电话助手出现后普通人该先问谁最怕漏接来电.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/AI电话助手出现后普通人该先问谁最怕漏接来电.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-06-26-以前最烦的每次都要重新教AI被一份个人说明书解决了",
+      "topicId": "personal-ai-manual",
+      "title": "以前最烦的每次都要重新教AI被一份个人说明书解决了",
+      "date": "2026-06-26",
+      "draftPath": "content/xhs/草稿/2026-06-26-以前最烦的每次都要重新教AI被一份个人说明书解决了.md",
+      "cover": "content/xhs/图片/workflows/topics/以前最烦的每次都要重新教AI被一份个人说明书解决了.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/以前最烦的每次都要重新教AI被一份个人说明书解决了.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-06-27-每天AI新闻那么多普通人该先问哪条会改掉你的工作动作",
+      "topicId": "ai-news-to-my-opportunity",
+      "title": "每天 AI 新闻那么多，普通人该先问哪条会改掉你的工作动作",
+      "date": "2026-06-27",
+      "draftPath": "content/xhs/草稿/2026-06-27-每天AI新闻那么多普通人该先问哪条会改掉你的工作动作.md",
+      "cover": "content/xhs/图片/workflows/topics/每天AI新闻那么多普通人该先问哪条会改掉你的工作动作.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/每天AI新闻那么多普通人该先问哪条会改掉你的工作动作.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-06-27-用AI前每次传文件都心里发虚用这张清单后30秒就能判断能不能传",
+      "topicId": "file-privacy-before-upload",
+      "title": "用 AI 前每次传文件都心里发虚，用这张清单后 30 秒就能判断能不能传",
+      "date": "2026-06-27",
+      "draftPath": "content/xhs/草稿/2026-06-27-用AI前每次传文件都心里发虚用这张清单后30秒就能判断能不能传.md",
+      "cover": "content/xhs/图片/workflows/topics/用AI前每次传文件都心里发虚用这张清单后30秒就能判断能不能传.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/用AI前每次传文件都心里发虚用这张清单后30秒就能判断能不能传.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-06-28-用AI前每天手动回催进度消息用AI后我只做最后一遍检查",
+      "topicId": "repeat-three-times-automate",
+      "title": "用 AI 前每天手动回催进度消息，用 AI 后我只做最后一遍检查",
+      "date": "2026-06-28",
+      "draftPath": "content/xhs/草稿/2026-06-28-用AI前每天手动回催进度消息用AI后我只做最后一遍检查.md",
+      "cover": "content/xhs/图片/workflows/topics/用AI前每天手动回催进度消息用AI后我只做最后一遍检查.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/用AI前每天手动回催进度消息用AI后我只做最后一遍检查.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-06-28-以前最烦的周末去哪总要吵半天被一张AI对比表解决了",
+      "topicId": "family-decision-not-argue",
+      "title": "以前最烦的周末去哪总要吵半天，被一张 AI 对比表解决了",
+      "date": "2026-06-28",
+      "draftPath": "content/xhs/草稿/2026-06-28-以前最烦的周末去哪总要吵半天被一张AI对比表解决了.md",
+      "cover": "content/xhs/图片/workflows/topics/以前最烦的周末去哪总要吵半天被一张AI对比表解决了.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/以前最烦的周末去哪总要吵半天被一张AI对比表解决了.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-06-29-以前最烦的新人总问同一个问题被一份AI手册解决了",
+      "topicId": "newcomer-repeats-questions",
+      "title": "以前最烦的新人总问同一个问题，被一份AI手册解决了",
+      "date": "2026-06-29",
+      "draftPath": "content/xhs/草稿/2026-06-29-以前最烦的新人总问同一个问题被一份AI手册解决了.md",
+      "cover": "content/xhs/图片/workflows/topics/以前最烦的新人总问同一个问题被一份AI手册解决了.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/以前最烦的新人总问同一个问题被一份AI手册解决了.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-06-29-用AI前只会收藏高手观点用AI后每篇都能拆出判断标准",
+      "topicId": "creator-brain-distill-to-me",
+      "title": "用 AI 前只会收藏高手观点，用 AI 后每篇都能拆出判断标准",
+      "date": "2026-06-29",
+      "draftPath": "content/xhs/草稿/2026-06-29-用AI前只会收藏高手观点用AI后每篇都能拆出判断标准.md",
+      "cover": "content/xhs/图片/workflows/topics/用AI前只会收藏高手观点用AI后每篇都能拆出判断标准.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/用AI前只会收藏高手观点用AI后每篇都能拆出判断标准.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-01-以前最烦的看见AI项目说明就想关被一张中文判断卡解决了",
+      "topicId": "ai-tool-no-vpn-alternative",
+      "title": "以前最烦的看见 AI 项目说明就想关，被一张中文判断卡解决了",
+      "date": "2026-07-01",
+      "draftPath": "content/xhs/草稿/2026-07-01-以前最烦的看见AI项目说明就想关被一张中文判断卡解决了.md",
+      "cover": "content/xhs/图片/workflows/topics/以前最烦的看见AI项目说明就想关被一张中文判断卡解决了.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/以前最烦的看见AI项目说明就想关被一张中文判断卡解决了.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-01-用AI前我只会改简历措辞用AI后先补最弱的一段经历",
+      "topicId": "resume-not-polish-first",
+      "title": "用 AI 前我只会改简历措辞，用 AI 后先补最弱的一段经历",
+      "date": "2026-07-01",
+      "draftPath": "content/xhs/草稿/2026-07-01-用AI前我只会改简历措辞用AI后先补最弱的一段经历.md",
+      "cover": "content/xhs/图片/workflows/topics/用AI前我只会改简历措辞用AI后先补最弱的一段经历.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/用AI前我只会改简历措辞用AI后先补最弱的一段经历.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-02-以前最烦的邮件回了三轮还没结果被一张回复目标表解决了",
+      "topicId": "email-polite-no-progress",
+      "title": "以前最烦的邮件回了三轮还没结果，被一张回复目标表解决了",
+      "date": "2026-07-02",
+      "draftPath": "content/xhs/草稿/2026-07-02-以前最烦的邮件回了三轮还没结果被一张回复目标表解决了.md",
+      "cover": "content/xhs/图片/workflows/topics/以前最烦的邮件回了三轮还没结果被一张回复目标表解决了.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/以前最烦的邮件回了三轮还没结果被一张回复目标表解决了.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-02-以前最烦的AI硬件买回家就吃灰被一张使用频率表解决了",
+      "topicId": "ai-hardware-before-buying",
+      "title": "以前最烦的 AI 硬件买回家就吃灰，被一张使用频率表解决了",
+      "date": "2026-07-02",
+      "draftPath": "content/xhs/草稿/2026-07-02-以前最烦的AI硬件买回家就吃灰被一张使用频率表解决了.md",
+      "cover": "content/xhs/图片/workflows/topics/以前最烦的AI硬件买回家就吃灰被一张使用频率表解决了.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/以前最烦的AI硬件买回家就吃灰被一张使用频率表解决了.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-03-以前最烦的老板3条语音听完就忘被AI待办表解决了",
+      "topicId": "voice-note-to-action",
+      "title": "以前最烦的老板 3 条语音听完就忘，被 AI 待办表解决了",
+      "date": "2026-07-03",
+      "draftPath": "content/xhs/草稿/2026-07-03-以前最烦的老板3条语音听完就忘被AI待办表解决了.md",
+      "cover": "content/xhs/图片/workflows/topics/以前最烦的老板3条语音听完就忘被AI待办表解决了.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/以前最烦的老板3条语音听完就忘被AI待办表解决了.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-03-用AI前视频像随机素材用AI后有了镜头感",
+      "topicId": "ai-video-not-model-but-shot",
+      "title": "用 AI 前视频像随机素材，用 AI 后有了镜头感",
+      "date": "2026-07-03",
+      "draftPath": "content/xhs/草稿/2026-07-03-用AI前视频像随机素材用AI后有了镜头感.md",
+      "cover": "content/xhs/图片/workflows/topics/用AI前视频像随机素材用AI后有了镜头感.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/用AI前视频像随机素材用AI后有了镜头感.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-04-用AI前表格越做越乱用AI后先问清要判断什么",
+      "topicId": "excel-from-question",
+      "title": "用 AI 前表格越做越乱，用 AI 后先问清要判断什么",
+      "date": "2026-07-04",
+      "draftPath": "content/xhs/草稿/2026-07-04-用AI前表格越做越乱用AI后先问清要判断什么.md",
+      "cover": "content/xhs/图片/workflows/topics/用AI前表格越做越乱用AI后先问清要判断什么.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/用AI前表格越做越乱用AI后先问清要判断什么.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-04-以前最烦的知识库搭到一半放弃被3张AI小卡解决了",
+      "topicId": "obsidian-ai-second-brain-small",
+      "title": "以前最烦的知识库搭到一半放弃，被 3 张 AI 小卡解决了",
+      "date": "2026-07-04",
+      "draftPath": "content/xhs/草稿/2026-07-04-以前最烦的知识库搭到一半放弃被3张AI小卡解决了.md",
+      "cover": "content/xhs/图片/workflows/topics/以前最烦的知识库搭到一半放弃被3张AI小卡解决了.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/以前最烦的知识库搭到一半放弃被3张AI小卡解决了.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-05-老板问所以呢直接套这3句结论话术",
+      "topicId": "boss-only-wants-conclusion",
+      "title": "老板问“所以呢”，直接套这 3 句结论话术",
+      "date": "2026-07-05",
+      "draftPath": "content/xhs/草稿/2026-07-05-老板问所以呢直接套这3句结论话术.md",
+      "cover": "content/xhs/图片/workflows/topics/老板问所以呢直接套这3句结论话术.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/老板问所以呢直接套这3句结论话术.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-05-小店漏接电话直接套这张AI前台拆解表",
+      "topicId": "local-shop-missed-calls",
+      "title": "小店漏接电话，直接套这张 AI 前台拆解表",
+      "date": "2026-07-05",
+      "draftPath": "content/xhs/草稿/2026-07-05-小店漏接电话直接套这张AI前台拆解表.md",
+      "cover": "content/xhs/图片/workflows/topics/小店漏接电话直接套这张AI前台拆解表.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/小店漏接电话直接套这张AI前台拆解表.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-06-重复小活做到第3遍直接套这张判断表",
+      "topicId": "repeat-three-times-automate",
+      "title": "重复小活做到第 3 遍，直接套这张判断表",
+      "date": "2026-07-06",
+      "draftPath": "content/xhs/草稿/2026-07-06-重复小活做到第3遍直接套这张判断表.md",
+      "cover": "content/xhs/图片/workflows/topics/重复小活做到第3遍直接套这张判断表.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/重复小活做到第3遍直接套这张判断表.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-06-Agent很火后普通人先问这4个闭环问题",
+      "topicId": "agent-small-loop-not-big-system",
+      "title": "Agent 很火后，普通人先问这 4 个闭环问题",
+      "date": "2026-07-06",
+      "draftPath": "content/xhs/草稿/2026-07-06-Agent很火后普通人先问这4个闭环问题.md",
+      "cover": "content/xhs/图片/workflows/topics/Agent很火后普通人先问这4个闭环问题.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/Agent很火后普通人先问这4个闭环问题.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-07-AI答得太空直接套这份工作交接表",
+      "topicId": "prompt-not-magic",
+      "title": "AI 答得太空？直接套这份工作交接表",
+      "date": "2026-07-07",
+      "draftPath": "content/xhs/草稿/2026-07-07-AI答得太空直接套这份工作交接表.md",
+      "cover": "content/xhs/图片/workflows/topics/AI答得太空直接套这份工作交接表.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/AI答得太空直接套这份工作交接表.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-07-随手装AI插件前直接套这份权限清单",
+      "topicId": "ai-tool-safety",
+      "title": "随手装 AI 插件前，直接套这份权限清单",
+      "date": "2026-07-07",
+      "draftPath": "content/xhs/草稿/2026-07-07-随手装AI插件前直接套这份权限清单.md",
+      "cover": "content/xhs/图片/workflows/topics/随手装AI插件前直接套这份权限清单.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/随手装AI插件前直接套这份权限清单.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-08-小工具做出来没人用直接套这张用户表",
+      "topicId": "first-users-not-product",
+      "title": "小工具做出来没人用，直接套这张用户表",
+      "date": "2026-07-08",
+      "draftPath": "content/xhs/草稿/2026-07-08-小工具做出来没人用直接套这张用户表.md",
+      "cover": "content/xhs/图片/workflows/topics/小工具做出来没人用直接套这张用户表.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/小工具做出来没人用直接套这张用户表.json"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "2026-07-08-面试被追问卡住直接套这张5栏复盘表",
+      "topicId": "interview-answers-too-smooth",
+      "title": "面试被追问卡住，直接套这张 5 栏复盘表",
+      "date": "2026-07-08",
+      "draftPath": "content/xhs/草稿/2026-07-08-面试被追问卡住直接套这张5栏复盘表.md",
+      "cover": "content/xhs/图片/workflows/topics/面试被追问卡住直接套这张5栏复盘表.json",
+      "covers": [
+        "content/xhs/图片/workflows/topics/面试被追问卡住直接套这张5栏复盘表.json"
+      ],
+      "status": "草稿"
+    }
+  ],
+  "published": [
+    {
+      "id": "2026-03-02-用Cursor一周搓出CRM",
+      "date": "2026-03-02",
+      "title": "用Cursor一周搓出CRM，结果业务直接能跑",
+      "ctr": null,
+      "saves": null,
+      "comments": null,
+      "review": null
+    },
+    {
+      "id": "2026-03-03-2",
+      "date": "2026-03-03",
+      "title": "2",
+      "ctr": null,
+      "saves": null,
+      "comments": null,
+      "review": null
+    },
+    {
+      "id": "2026-03-03-别再单打独斗",
+      "date": "2026-03-03",
+      "title": "别再单打独斗",
+      "ctr": null,
+      "saves": null,
+      "comments": null,
+      "review": null
+    },
+    {
+      "id": "2026-03-04",
+      "date": "2026-03-04",
+      "title": "Cursor 陷入死循环？Gemini「盲审」5分钟救活了",
+      "ctr": null,
+      "saves": null,
+      "comments": null,
+      "review": null
+    },
+    {
+      "id": "2026-03-05",
+      "date": "2026-03-05",
+      "title": "原文",
+      "ctr": null,
+      "saves": null,
+      "comments": null,
+      "review": null
+    },
+    {
+      "id": "2026-03-06",
+      "date": "2026-03-06",
+      "title": "2026-03-06",
+      "ctr": null,
+      "saves": null,
+      "comments": null,
+      "review": null
+    },
+    {
+      "id": "2026-03-07",
+      "date": "2026-03-07",
+      "title": "2026-03-07",
+      "ctr": null,
+      "saves": null,
+      "comments": null,
+      "review": null
+    },
+    {
+      "id": "2026-03-09",
+      "date": "2026-03-09",
+      "title": "2026-03-09",
+      "ctr": null,
+      "saves": null,
+      "comments": null,
+      "review": null
+    },
+    {
+      "id": "2026-03-10",
+      "date": "2026-03-10",
+      "title": "2026-03-10",
+      "ctr": null,
+      "saves": null,
+      "comments": null,
+      "review": null
+    }
+  ]
+}

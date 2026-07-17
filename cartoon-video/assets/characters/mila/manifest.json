@@ -1,0 +1,173 @@
+{
+  "character_slug": "mila",
+  "role_name": "Mila",
+  "character_type": "ageless female-coded anthropomorphic fox English guide",
+  "character_age_policy": "ageless",
+  "target_age_range": "1-6",
+  "created_at": "2026-06-19",
+  "last_updated": "2026-06-22",
+  "generator": {
+    "tool": "Codex built-in image_gen",
+    "model_version": "not exposed"
+  },
+  "bible_status": {
+    "portrait_master": "approved",
+    "landscape_master": "approved",
+    "turnaround_sheet": "approved",
+    "expression_sheet": "approved",
+    "manifest": "approved"
+  },
+  "positioning": {
+    "english": "warm female fox guide for kids English learning videos",
+    "chinese": "狐狸姐姐 / 亲子英语引导员",
+    "voice_persona": "warm female voice, slow pace, clear English, gentle pause, caregiver-friendly",
+    "teaching_role": "daily-life guide who models simple English, gestures, waits, and invites caregiver interaction"
+  },
+  "locked_traits": {
+    "visual_traits": [
+      "orange head and outer ears",
+      "cream muzzle",
+      "cream inner ears",
+      "cream chest patch",
+      "black oval nose",
+      "large dark oval eyes with white highlights",
+      "small closed smiling mouth or neutral closed mouth",
+      "rounded head",
+      "short torso",
+      "short arms and legs",
+      "large orange tail with cream tip",
+      "tiny rounded cream-yellow hair clip near one ear"
+    ],
+    "clothing": [
+      "plain teal-green hoodie",
+      "approved hoodie color family: #68B7A5 teal green",
+      "no readable text",
+      "no logo",
+      "no skirt",
+      "no complex accessories"
+    ],
+    "palette": [
+      "orange",
+      "cream",
+      "teal green",
+      "muted green",
+      "warm cream",
+      "cream yellow"
+    ],
+    "mouth_strategy": "closed-mouth smile or neutral mouth; no precise lip sync required"
+  },
+  "approved_assets": [
+    {
+      "id": "mila-master-portrait-9x16",
+      "path": "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-master-portrait-9x16.png",
+      "source_path": "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-master-portrait-9x16-sky-blue-backup.png",
+      "role": "portrait_master",
+      "dimensions": "1080x1920",
+      "status": "approved",
+      "generated_at": "2026-06-19",
+      "approved_at": "2026-06-22",
+      "generator_tool": "Codex built-in image_gen",
+      "model_version": "not exposed",
+      "post_processing": "HSV hoodie recolor from sky blue to teal green, preserving shading and line work.",
+      "notes": "Primary front-facing identity source. Female-coded fox guide with a daily-life home scene and approved teal-green hoodie."
+    },
+    {
+      "id": "mila-master-landscape-16x9",
+      "path": "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-master-landscape-16x9.png",
+      "role": "landscape_master",
+      "dimensions": "1920x1080",
+      "status": "approved",
+      "generated_at": "2026-06-19",
+      "approved_at": "2026-06-22",
+      "generator_tool": "ImageMagick deterministic layout conversion",
+      "model_version": "not applicable",
+      "notes": "Derived from approved teal-green portrait master to preserve character identity."
+    },
+    {
+      "id": "mila-turnaround-sheet",
+      "path": "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-turnaround-sheet.png",
+      "source_path": "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-turnaround-sheet-sky-blue-backup.png",
+      "role": "turnaround_sheet",
+      "dimensions": "1920x1080",
+      "status": "approved",
+      "generated_at": "2026-06-19",
+      "approved_at": "2026-06-22",
+      "generator_tool": "Codex built-in image_gen",
+      "model_version": "not exposed",
+      "post_processing": "HSV hoodie recolor from sky blue to teal green, preserving shading and line work.",
+      "notes": "Front, three-quarter, side, and back views. Use as side/back reference."
+    },
+    {
+      "id": "mila-expression-sheet",
+      "path": "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-expression-sheet.png",
+      "source_path": "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-expression-sheet-sky-blue-backup.png",
+      "role": "expression_sheet",
+      "dimensions": "1920x1080",
+      "status": "approved",
+      "generated_at": "2026-06-19",
+      "approved_at": "2026-06-22",
+      "generator_tool": "Codex built-in image_gen",
+      "model_version": "not exposed",
+      "post_processing": "HSV hoodie recolor from sky blue to teal green, preserving shading and line work.",
+      "notes": "Eight toddler-friendly expressions and gestures. Closed or neutral mouth only."
+    }
+  ],
+  "backup_assets": [
+    {
+      "id": "mila-master-portrait-9x16-sky-blue-backup",
+      "path": "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-master-portrait-9x16-sky-blue-backup.png",
+      "role": "portrait_master_color_backup",
+      "dimensions": "1080x1920",
+      "notes": "Original sky-blue hoodie version retained for rollback only."
+    },
+    {
+      "id": "mila-master-landscape-16x9-sky-blue-backup",
+      "path": "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-master-landscape-16x9-sky-blue-backup.png",
+      "role": "landscape_master_color_backup",
+      "dimensions": "1920x1080",
+      "notes": "Original sky-blue hoodie version retained for rollback only."
+    },
+    {
+      "id": "mila-turnaround-sheet-sky-blue-backup",
+      "path": "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-turnaround-sheet-sky-blue-backup.png",
+      "role": "turnaround_sheet_color_backup",
+      "dimensions": "1920x1080",
+      "notes": "Original sky-blue hoodie version retained for rollback only."
+    },
+    {
+      "id": "mila-expression-sheet-sky-blue-backup",
+      "path": "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-expression-sheet-sky-blue-backup.png",
+      "role": "expression_sheet_color_backup",
+      "dimensions": "1920x1080",
+      "notes": "Original sky-blue hoodie version retained for rollback only."
+    }
+  ],
+  "reference_policy": {
+    "required_references_for_future_generation": [
+      "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-master-portrait-9x16.png",
+      "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-turnaround-sheet.png",
+      "/Users/kp/workspace/video/ai-generated/cartoon-video/assets/characters/mila/mila-expression-sheet.png"
+    ],
+    "rule": "All later Mila scene, pose, word-lesson, and video-shot assets must use the approved portrait master, turnaround sheet, and expression sheet as visual references whenever the image tool supports reference inputs. If reference images are not supported, mark outputs as drafts."
+  },
+  "scene_sets": {
+    "daily_life": {
+      "target_age": "1-3",
+      "use_for": "home-life immersion and concrete daily vocabulary"
+    },
+    "outdoor": {
+      "target_age": "2-6",
+      "use_for": "contextual vocabulary expansion"
+    },
+    "classroom": {
+      "target_age": "4-6",
+      "use_for": "structured learning, review, and flashcard scenes"
+    }
+  },
+  "quality_notes": [
+    "Do not add heavy makeup, skirt, readable text, logos, or extra accessories.",
+    "Keep the hair clip small and rounded; it should not become the main identity anchor.",
+    "Prefer closed-mouth and neutral-mouth expressions so video production does not depend on lip sync.",
+    "For ages 1-3, use daily-life scenes instead of classroom scenes."
+  ]
+}

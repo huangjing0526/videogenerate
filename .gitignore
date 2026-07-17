@@ -1,0 +1,16 @@
+.DS_Store
+
+# HyperFrames 代码动效支线工具（本地参考，见 SOP §12），带独立 .git，不纳入主仓库
+video-spec-builder/
+
+# 生成产物与大体积媒体：避免继续把大文件提交进仓库
+**/output/
+案例复刻/案例原片/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.psd
+*.zip
